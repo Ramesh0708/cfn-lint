@@ -232,3 +232,127 @@ def test_gamelift_nothing_queryable_keeps_existing(script, gamelift):
     script.gamelift_api()
 
     assert gamelift.result()["us-east-1"] == {"enum": ["keep.large"]}
+
+
+def _instance_type(
+    name,
+    *,
+    max_enis=2,
+    max_ebs=27,
+    limit_type="shared",
+    hypervisor="nitro",
+):
+    return {
+        "InstanceType": name,
+        "Hypervisor": hypervisor,
+        "NetworkInfo": {"MaximumNetworkInterfaces": max_enis},
+        "EbsInfo": {
+            "MaximumEbsAttachments": max_ebs,
+            "AttachmentLimitType": limit_type,
+        },
+    }
+
+
+@pytest.fixture
+def attachment_limits(script, tmp_path, monkeypatch):
+    monkeypatch.chdir(tmp_path)
+    output = tmp_path / _OUTPUT
+    output.mkdir(parents=True)
+    path = output / "instancetype_attachment_limits.json"
+
+    class Limits:
+        stubbers = {}
+
+        def existing(self, data):
+            path.write_text(json.dumps(data))
+
+        def region(self, region, *pages, error=None):
+            client = boto3.client(
+                "ec2",
+                region_name=region,
+                aws_access_key_id="x",
+                aws_secret_access_key="x",
+            )
+            stubber = Stubber(client)
+            for page in pages:
+                stubber.add_response("describe_instance_types", page)
+            if error:
+                stubber.add_client_error(
+                    "describe_instance_types", service_error_code=error
+                )
+            stubber.activate()
+            self.stubbers[region] = (client, stubber)
+
+        def result(self):
+            return json.loads(path.read_text())
+
+    fake = Limits()
+
+    class Session:
+        def client(self, service, region_name, config=None):
+            assert service == "ec2"
+            return fake.stubbers[region_name][0]
+
+    monkeypatch.setattr(script, "session", Session())
+    monkeypatch.setattr(script, "REGIONS", ["us-east-1", "eu-west-1"])
+    return fake
+
+
+def test_attachment_limits_pagination_and_shape(script, attachment_limits):
+    attachment_limits.existing(
+        {"description": "old", "instanceTypes": {"old.large": {}}}
+    )
+    attachment_limits.region(
+        "us-east-1",
+        {
+            "InstanceTypes": [_instance_type("t3.micro")],
+            "NextToken": "n",
+        },
+        {
+            "InstanceTypes": [
+                _instance_type(
+                    "m7i.large", max_enis=3, max_ebs=32, limit_type="dedicated"
+                ),
+                _instance_type("t2.micro", max_enis=2, max_ebs=40, hypervisor="xen"),
+            ]
+        },
+    )
+
+    script.ec2_attachment_limits_api()
+
+    assert attachment_limits.result() == {
+        "description": "Automatically updated using aws api",
+        "instanceTypes": {
+            "m7i.large": {
+                "attachmentLimitType": "dedicated",
+                "maximumEbsAttachments": 32,
+                "maximumNetworkInterfaces": 3,
+            },
+            "t2.micro": {
+                "attachmentLimitType": "shared",
+                "hypervisor": "xen",
+                "maximumEbsAttachments": 40,
+                "maximumNetworkInterfaces": 2,
+            },
+            "t3.micro": {
+                "attachmentLimitType": "shared",
+                "maximumEbsAttachments": 27,
+                "maximumNetworkInterfaces": 2,
+            },
+        },
+    }
+    attachment_limits.stubbers["us-east-1"][1].assert_no_pending_responses()
+
+
+def test_attachment_limits_keep_existing_when_unqueryable(script, attachment_limits):
+    existing = {
+        "description": "keep",
+        "instanceTypes": {"t3.micro": {"maximumNetworkInterfaces": 2}},
+    }
+    attachment_limits.existing(existing)
+    attachment_limits.region("us-east-1", error="AuthFailure")
+    attachment_limits.region("eu-west-1", {"InstanceTypes": []})
+
+    script.ec2_attachment_limits_api()
+
+    assert attachment_limits.result() == existing

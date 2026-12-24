@@ -14,7 +14,7 @@ import boto3
 from botocore.client import Config
 from botocore.exceptions import BotoCoreError, ClientError
 
-from cfnlint.helpers import REGIONS
+from cfnlint.helpers import REGIONS, format_json_string
 
 LOGGER = logging.getLogger("cfnlint")
 
@@ -29,6 +29,10 @@ elasticache_client = session.client(
 sagemaker_client = session.client("sagemaker", region_name="us-east-1", config=config)
 
 _EC2_INSTANCE_TYPE = ("aws_ec2_instance", "instancetype_enum")
+_EC2_ATTACHMENT_LIMITS = (
+    "aws_ec2_instance",
+    "instancetype_attachment_limits",
+)
 _GAMELIFT_INSTANCE_TYPE = ("aws_gamelift_fleet", "ec2instancetype_enum")
 
 _ENGINE_SUPPORTED = [
@@ -617,6 +621,85 @@ def ec2_api():
     _replace_regional_enum(_EC2_INSTANCE_TYPE, get_ec2_instance_types, "EC2")
 
 
+def _attachment_limit_entry(info):
+    """Keep the DescribeInstanceTypes fields the attachment rule needs"""
+    entry = {}
+    network = info.get("NetworkInfo") or {}
+    ebs = info.get("EbsInfo") or {}
+    max_enis = network.get("MaximumNetworkInterfaces")
+    if isinstance(max_enis, int):
+        entry["maximumNetworkInterfaces"] = max_enis
+    max_ebs = ebs.get("MaximumEbsAttachments")
+    if isinstance(max_ebs, int):
+        entry["maximumEbsAttachments"] = max_ebs
+    limit_type = ebs.get("AttachmentLimitType")
+    if isinstance(limit_type, str):
+        entry["attachmentLimitType"] = limit_type
+    hypervisor = info.get("Hypervisor")
+    if hypervisor == "xen":
+        entry["hypervisor"] = "xen"
+    return entry
+
+
+def get_ec2_instance_type_attachment_limits(region):
+    """Per-type ENI and EBS attachment limits from DescribeInstanceTypes"""
+    client = session.client("ec2", region_name=region, config=regional_config)
+    results = {}
+    paginator = client.get_paginator("describe_instance_types")
+    for page in paginator.paginate(IncludeUnsupportedInRegion=True):
+        for info in page.get("InstanceTypes", []):
+            instance_type = info.get("InstanceType")
+            if not instance_type:
+                continue
+            entry = _attachment_limit_entry(info)
+            if entry:
+                results[instance_type] = entry
+    return results
+
+
+def ec2_attachment_limits_api():
+    """Refresh per-type attachment limits used by E3734.
+
+    Limits are instance-type properties, not regional offerings. The first
+    region that answers is enough. A failed run keeps the existing file so
+    the script never writes an empty table.
+    """
+    results = {}
+    regions = ["us-east-1"] + [region for region in REGIONS if region != "us-east-1"]
+    for region in regions:
+        try:
+            results = get_ec2_instance_type_attachment_limits(region)
+        except (BotoCoreError, ClientError) as err:
+            LOGGER.warning(
+                f"Could not query EC2 attachment limits in {region!r}: {err}"
+            )
+            results = {}
+            continue
+        if results:
+            LOGGER.info(
+                f"Collected attachment limits for {len(results)} instance "
+                f"types from {region!r}"
+            )
+            break
+
+    if not results:
+        LOGGER.warning(
+            "DescribeInstanceTypes returned no attachment limits; "
+            "keeping the existing table"
+        )
+        return
+
+    resource, filename = _EC2_ATTACHMENT_LIMITS
+    path = f"src/cfnlint/data/schemas/extensions/{resource}/{filename}.json"
+    payload = {
+        "description": "Automatically updated using aws api",
+        "instanceTypes": results,
+    }
+    with open(path, "w+", encoding="utf-8") as f:
+        f.write(format_json_string(payload))
+        f.write("\n")
+
+
 def get_gamelift_instance_types(region):
     """Instance types GameLift supports in a region (#4885)"""
     client = session.client("gamelift", region_name=region, config=config)
@@ -690,6 +773,8 @@ def main():
     elasticache_api()
     LOGGER.info("Starting EC2 data collection")
     ec2_api()
+    LOGGER.info("Starting EC2 attachment limit collection")
+    ec2_attachment_limits_api()
     LOGGER.info("Starting GameLift data collection")
     gamelift_api()
     LOGGER.info("Starting SageMaker data collection")

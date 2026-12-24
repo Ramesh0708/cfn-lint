@@ -1,0 +1,7340 @@
+{
+ "description": "Seeded from the AWS EC2 Instance Types Guide (https://docs.aws.amazon.com/ec2/latest/instancetypes/) on 2026-12-23. maximumEbsAttachments is the documented EBS volume limit with the primary network interface. Regenerate from DescribeInstanceTypes with scripts/update_schemas_from_aws_api.py.",
+ "instanceTypes": {
+  "a1.2xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "a1.4xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "a1.large": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 3
+  },
+  "a1.medium": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 2
+  },
+  "a1.metal": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 31,
+   "maximumNetworkInterfaces": 8
+  },
+  "a1.xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "c1.medium": {
+   "maximumNetworkInterfaces": 2
+  },
+  "c1.xlarge": {
+   "attachmentLimitType": "xen",
+   "hypervisor": "xen",
+   "maximumEbsAttachments": 39,
+   "maximumNetworkInterfaces": 4
+  },
+  "c3.2xlarge": {
+   "attachmentLimitType": "xen",
+   "hypervisor": "xen",
+   "maximumEbsAttachments": 39,
+   "maximumNetworkInterfaces": 4
+  },
+  "c3.4xlarge": {
+   "attachmentLimitType": "xen",
+   "hypervisor": "xen",
+   "maximumEbsAttachments": 39,
+   "maximumNetworkInterfaces": 8
+  },
+  "c3.8xlarge": {
+   "maximumNetworkInterfaces": 8
+  },
+  "c3.large": {
+   "maximumNetworkInterfaces": 3
+  },
+  "c3.xlarge": {
+   "attachmentLimitType": "xen",
+   "hypervisor": "xen",
+   "maximumEbsAttachments": 39,
+   "maximumNetworkInterfaces": 4
+  },
+  "c4.2xlarge": {
+   "attachmentLimitType": "xen",
+   "hypervisor": "xen",
+   "maximumEbsAttachments": 40,
+   "maximumNetworkInterfaces": 4
+  },
+  "c4.4xlarge": {
+   "attachmentLimitType": "xen",
+   "hypervisor": "xen",
+   "maximumEbsAttachments": 40,
+   "maximumNetworkInterfaces": 8
+  },
+  "c4.8xlarge": {
+   "attachmentLimitType": "xen",
+   "hypervisor": "xen",
+   "maximumEbsAttachments": 40,
+   "maximumNetworkInterfaces": 8
+  },
+  "c4.large": {
+   "attachmentLimitType": "xen",
+   "hypervisor": "xen",
+   "maximumEbsAttachments": 40,
+   "maximumNetworkInterfaces": 3
+  },
+  "c4.xlarge": {
+   "attachmentLimitType": "xen",
+   "hypervisor": "xen",
+   "maximumEbsAttachments": 40,
+   "maximumNetworkInterfaces": 4
+  },
+  "c5.12xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "c5.18xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 15
+  },
+  "c5.24xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 15
+  },
+  "c5.2xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "c5.4xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "c5.9xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "c5.large": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 3
+  },
+  "c5.metal": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 31,
+   "maximumNetworkInterfaces": 15
+  },
+  "c5.xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "c5a.12xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "c5a.16xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 15
+  },
+  "c5a.24xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 15
+  },
+  "c5a.2xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "c5a.4xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "c5a.8xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "c5a.large": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 3
+  },
+  "c5a.xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "c5ad.12xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 8
+  },
+  "c5ad.16xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 15
+  },
+  "c5ad.24xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 15
+  },
+  "c5ad.2xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 4
+  },
+  "c5ad.4xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 8
+  },
+  "c5ad.8xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 8
+  },
+  "c5ad.large": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 3
+  },
+  "c5ad.xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 4
+  },
+  "c5d.12xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 8
+  },
+  "c5d.18xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 15
+  },
+  "c5d.24xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 23,
+   "maximumNetworkInterfaces": 15
+  },
+  "c5d.2xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 4
+  },
+  "c5d.4xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 8
+  },
+  "c5d.9xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 8
+  },
+  "c5d.large": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 3
+  },
+  "c5d.metal": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 31,
+   "maximumNetworkInterfaces": 15
+  },
+  "c5d.xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 4
+  },
+  "c5n.18xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 15
+  },
+  "c5n.2xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "c5n.4xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "c5n.9xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "c5n.large": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 3
+  },
+  "c5n.metal": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 31,
+   "maximumNetworkInterfaces": 15
+  },
+  "c5n.xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "c6a.12xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "c6a.16xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 15
+  },
+  "c6a.24xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 15
+  },
+  "c6a.2xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "c6a.32xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 15
+  },
+  "c6a.48xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 15
+  },
+  "c6a.4xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "c6a.8xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "c6a.large": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 3
+  },
+  "c6a.metal": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 31,
+   "maximumNetworkInterfaces": 15
+  },
+  "c6a.xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "c6g.12xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "c6g.16xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 15
+  },
+  "c6g.2xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "c6g.4xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "c6g.8xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "c6g.large": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 3
+  },
+  "c6g.medium": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 2
+  },
+  "c6g.metal": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 31,
+   "maximumNetworkInterfaces": 15
+  },
+  "c6g.xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "c6gd.12xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 8
+  },
+  "c6gd.16xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 15
+  },
+  "c6gd.2xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 4
+  },
+  "c6gd.4xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 8
+  },
+  "c6gd.8xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 8
+  },
+  "c6gd.large": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 3
+  },
+  "c6gd.medium": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 2
+  },
+  "c6gd.metal": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 31,
+   "maximumNetworkInterfaces": 15
+  },
+  "c6gd.xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 4
+  },
+  "c6gn.12xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "c6gn.16xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 15
+  },
+  "c6gn.2xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "c6gn.4xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "c6gn.8xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "c6gn.large": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 3
+  },
+  "c6gn.medium": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 2
+  },
+  "c6gn.xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "c6i.12xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "c6i.16xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 15
+  },
+  "c6i.24xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 15
+  },
+  "c6i.2xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "c6i.32xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 15
+  },
+  "c6i.4xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "c6i.8xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "c6i.large": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 3
+  },
+  "c6i.metal": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 31,
+   "maximumNetworkInterfaces": 15
+  },
+  "c6i.xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "c6id.12xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 8
+  },
+  "c6id.16xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 15
+  },
+  "c6id.24xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 23,
+   "maximumNetworkInterfaces": 15
+  },
+  "c6id.2xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 4
+  },
+  "c6id.32xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 23,
+   "maximumNetworkInterfaces": 15
+  },
+  "c6id.4xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 8
+  },
+  "c6id.8xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 8
+  },
+  "c6id.large": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 3
+  },
+  "c6id.metal": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 31,
+   "maximumNetworkInterfaces": 15
+  },
+  "c6id.xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 4
+  },
+  "c6in.12xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "c6in.16xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 15
+  },
+  "c6in.24xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 15
+  },
+  "c6in.2xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "c6in.32xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 16
+  },
+  "c6in.4xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "c6in.8xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "c6in.large": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 3
+  },
+  "c6in.metal": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 31,
+   "maximumNetworkInterfaces": 16
+  },
+  "c6in.xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "c7a.12xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "c7a.16xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 48,
+   "maximumNetworkInterfaces": 15
+  },
+  "c7a.24xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 15
+  },
+  "c7a.2xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "c7a.32xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 88,
+   "maximumNetworkInterfaces": 15
+  },
+  "c7a.48xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 15
+  },
+  "c7a.4xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "c7a.8xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "c7a.large": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 3
+  },
+  "c7a.medium": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 2
+  },
+  "c7a.metal-48xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 79,
+   "maximumNetworkInterfaces": 15
+  },
+  "c7a.xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "c7g.12xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "c7g.16xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 15
+  },
+  "c7g.2xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "c7g.4xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "c7g.8xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "c7g.large": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 3
+  },
+  "c7g.medium": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 2
+  },
+  "c7g.metal": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 31,
+   "maximumNetworkInterfaces": 15
+  },
+  "c7g.xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "c7gd.12xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 8
+  },
+  "c7gd.16xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 15
+  },
+  "c7gd.2xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 4
+  },
+  "c7gd.4xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 8
+  },
+  "c7gd.8xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 8
+  },
+  "c7gd.large": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 3
+  },
+  "c7gd.medium": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 2
+  },
+  "c7gd.metal": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 31,
+   "maximumNetworkInterfaces": 15
+  },
+  "c7gd.xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 4
+  },
+  "c7gn.12xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "c7gn.16xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 15
+  },
+  "c7gn.2xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "c7gn.4xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "c7gn.8xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "c7gn.large": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 3
+  },
+  "c7gn.medium": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 2
+  },
+  "c7gn.metal": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 31,
+   "maximumNetworkInterfaces": 15
+  },
+  "c7gn.xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "c7i-flex.12xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "c7i-flex.16xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 48,
+   "maximumNetworkInterfaces": 15
+  },
+  "c7i-flex.2xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "c7i-flex.4xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "c7i-flex.8xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "c7i-flex.large": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 3
+  },
+  "c7i-flex.xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "c7i.12xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "c7i.16xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 48,
+   "maximumNetworkInterfaces": 15
+  },
+  "c7i.24xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 15
+  },
+  "c7i.2xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "c7i.48xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 15
+  },
+  "c7i.4xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "c7i.8xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "c7i.large": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 3
+  },
+  "c7i.metal-24xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 39,
+   "maximumNetworkInterfaces": 15
+  },
+  "c7i.metal-48xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 79,
+   "maximumNetworkInterfaces": 15
+  },
+  "c7i.xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "c8a.12xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 12
+  },
+  "c8a.16xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 48,
+   "maximumNetworkInterfaces": 16
+  },
+  "c8a.24xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 16
+  },
+  "c8a.2xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "c8a.48xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 24
+  },
+  "c8a.4xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "c8a.8xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 10
+  },
+  "c8a.large": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 3
+  },
+  "c8a.medium": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 2
+  },
+  "c8a.metal-24xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 16
+  },
+  "c8a.metal-48xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 79,
+   "maximumNetworkInterfaces": 24
+  },
+  "c8a.xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "c8g.12xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "c8g.16xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 48,
+   "maximumNetworkInterfaces": 15
+  },
+  "c8g.24xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 15
+  },
+  "c8g.2xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "c8g.48xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 15
+  },
+  "c8g.4xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "c8g.8xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "c8g.large": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 3
+  },
+  "c8g.medium": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 2
+  },
+  "c8g.metal-24xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 39,
+   "maximumNetworkInterfaces": 15
+  },
+  "c8g.metal-48xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 79,
+   "maximumNetworkInterfaces": 15
+  },
+  "c8g.xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "c8gb.12xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 12
+  },
+  "c8gb.16xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 48,
+   "maximumNetworkInterfaces": 16
+  },
+  "c8gb.24xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 24
+  },
+  "c8gb.2xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "c8gb.48xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 24
+  },
+  "c8gb.4xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "c8gb.8xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 10
+  },
+  "c8gb.large": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 3
+  },
+  "c8gb.medium": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 2
+  },
+  "c8gb.metal-24xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 39,
+   "maximumNetworkInterfaces": 24
+  },
+  "c8gb.metal-48xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 78,
+   "maximumNetworkInterfaces": 24
+  },
+  "c8gb.xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "c8gd.12xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "c8gd.16xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 48,
+   "maximumNetworkInterfaces": 15
+  },
+  "c8gd.24xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 15
+  },
+  "c8gd.2xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "c8gd.48xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 15
+  },
+  "c8gd.4xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "c8gd.8xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "c8gd.large": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 3
+  },
+  "c8gd.medium": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 2
+  },
+  "c8gd.metal-24xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 39,
+   "maximumNetworkInterfaces": 15
+  },
+  "c8gd.metal-48xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 79,
+   "maximumNetworkInterfaces": 15
+  },
+  "c8gd.xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "c8gn.12xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 12
+  },
+  "c8gn.16xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 48,
+   "maximumNetworkInterfaces": 16
+  },
+  "c8gn.24xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 24
+  },
+  "c8gn.2xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "c8gn.48xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 24
+  },
+  "c8gn.4xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "c8gn.8xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 10
+  },
+  "c8gn.large": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 3
+  },
+  "c8gn.medium": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 2
+  },
+  "c8gn.metal-24xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 39,
+   "maximumNetworkInterfaces": 24
+  },
+  "c8gn.metal-48xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 78,
+   "maximumNetworkInterfaces": 24
+  },
+  "c8gn.xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "c8i-flex.12xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 12
+  },
+  "c8i-flex.16xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 48,
+   "maximumNetworkInterfaces": 16
+  },
+  "c8i-flex.2xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "c8i-flex.4xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "c8i-flex.8xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 10
+  },
+  "c8i-flex.large": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 3
+  },
+  "c8i-flex.xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "c8i.12xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 12
+  },
+  "c8i.16xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 48,
+   "maximumNetworkInterfaces": 16
+  },
+  "c8i.24xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 16
+  },
+  "c8i.2xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "c8i.32xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 88,
+   "maximumNetworkInterfaces": 24
+  },
+  "c8i.48xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 24
+  },
+  "c8i.4xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "c8i.8xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 10
+  },
+  "c8i.96xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 24
+  },
+  "c8i.large": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 3
+  },
+  "c8i.metal-48xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 24
+  },
+  "c8i.metal-96xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 79,
+   "maximumNetworkInterfaces": 24
+  },
+  "c8i.xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "c8ib.12xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 12
+  },
+  "c8ib.16xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 48,
+   "maximumNetworkInterfaces": 16
+  },
+  "c8ib.24xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 16
+  },
+  "c8ib.2xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "c8ib.32xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 88,
+   "maximumNetworkInterfaces": 16
+  },
+  "c8ib.48xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 24
+  },
+  "c8ib.4xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "c8ib.8xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "c8ib.96xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 24
+  },
+  "c8ib.large": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "c8ib.metal-48xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 24
+  },
+  "c8ib.metal-96xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 78,
+   "maximumNetworkInterfaces": 24
+  },
+  "c8ib.xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "c8id.12xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 12
+  },
+  "c8id.16xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 48,
+   "maximumNetworkInterfaces": 16
+  },
+  "c8id.24xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 16
+  },
+  "c8id.2xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "c8id.32xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 88,
+   "maximumNetworkInterfaces": 24
+  },
+  "c8id.48xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 24
+  },
+  "c8id.4xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "c8id.8xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 10
+  },
+  "c8id.96xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 24
+  },
+  "c8id.large": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 3
+  },
+  "c8id.metal-48xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 24
+  },
+  "c8id.metal-96xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 79,
+   "maximumNetworkInterfaces": 24
+  },
+  "c8id.xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "c8in.12xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 12
+  },
+  "c8in.16xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 48,
+   "maximumNetworkInterfaces": 16
+  },
+  "c8in.24xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 16
+  },
+  "c8in.2xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "c8in.32xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 88,
+   "maximumNetworkInterfaces": 16
+  },
+  "c8in.48xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 24
+  },
+  "c8in.4xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "c8in.8xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "c8in.96xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 24
+  },
+  "c8in.large": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "c8in.metal-48xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 24
+  },
+  "c8in.metal-96xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 78,
+   "maximumNetworkInterfaces": 24
+  },
+  "c8in.xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "c8ine.12xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 12
+  },
+  "c8ine.2xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "c8ine.4xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "c8ine.8xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "c8ine.large": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "c8ine.xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "c9g.12xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 12
+  },
+  "c9g.16xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 48,
+   "maximumNetworkInterfaces": 16
+  },
+  "c9g.24xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 24
+  },
+  "c9g.2xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "c9g.48xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 24
+  },
+  "c9g.4xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "c9g.8xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 10
+  },
+  "c9g.large": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 3
+  },
+  "c9g.medium": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 2
+  },
+  "c9g.metal-48xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 79,
+   "maximumNetworkInterfaces": 24
+  },
+  "c9g.xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "c9gd.12xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 12
+  },
+  "c9gd.16xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 48,
+   "maximumNetworkInterfaces": 16
+  },
+  "c9gd.24xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 24
+  },
+  "c9gd.2xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "c9gd.48xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 24
+  },
+  "c9gd.4xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "c9gd.8xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 10
+  },
+  "c9gd.large": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 3
+  },
+  "c9gd.medium": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 2
+  },
+  "c9gd.metal-48xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 79,
+   "maximumNetworkInterfaces": 24
+  },
+  "c9gd.xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "d2.2xlarge": {
+   "attachmentLimitType": "xen",
+   "hypervisor": "xen",
+   "maximumEbsAttachments": 40,
+   "maximumNetworkInterfaces": 4
+  },
+  "d2.4xlarge": {
+   "attachmentLimitType": "xen",
+   "hypervisor": "xen",
+   "maximumEbsAttachments": 40,
+   "maximumNetworkInterfaces": 8
+  },
+  "d2.8xlarge": {
+   "attachmentLimitType": "xen",
+   "hypervisor": "xen",
+   "maximumEbsAttachments": 40,
+   "maximumNetworkInterfaces": 8
+  },
+  "d2.xlarge": {
+   "attachmentLimitType": "xen",
+   "hypervisor": "xen",
+   "maximumEbsAttachments": 40,
+   "maximumNetworkInterfaces": 4
+  },
+  "d3.2xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 21,
+   "maximumNetworkInterfaces": 4
+  },
+  "d3.4xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 15,
+   "maximumNetworkInterfaces": 4
+  },
+  "d3.8xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 3,
+   "maximumNetworkInterfaces": 3
+  },
+  "d3.xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 24,
+   "maximumNetworkInterfaces": 4
+  },
+  "d3en.12xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 3,
+   "maximumNetworkInterfaces": 3
+  },
+  "d3en.2xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 23,
+   "maximumNetworkInterfaces": 4
+  },
+  "d3en.4xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 19,
+   "maximumNetworkInterfaces": 4
+  },
+  "d3en.6xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 15,
+   "maximumNetworkInterfaces": 4
+  },
+  "d3en.8xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 11,
+   "maximumNetworkInterfaces": 4
+  },
+  "d3en.xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 4
+  },
+  "dl1.24xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 28,
+   "maximumNetworkInterfaces": 60
+  },
+  "dl2q.24xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 19,
+   "maximumNetworkInterfaces": 15
+  },
+  "f2.12xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "f2.48xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 15
+  },
+  "f2.6xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "g3.16xlarge": {
+   "attachmentLimitType": "xen",
+   "hypervisor": "xen",
+   "maximumEbsAttachments": 23,
+   "maximumNetworkInterfaces": 15
+  },
+  "g3.4xlarge": {
+   "attachmentLimitType": "xen",
+   "hypervisor": "xen",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 8
+  },
+  "g3.8xlarge": {
+   "attachmentLimitType": "xen",
+   "hypervisor": "xen",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 8
+  },
+  "g4ad.16xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 21,
+   "maximumNetworkInterfaces": 8
+  },
+  "g4ad.2xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 2
+  },
+  "g4ad.4xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 3
+  },
+  "g4ad.8xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 24,
+   "maximumNetworkInterfaces": 4
+  },
+  "g4ad.xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 2
+  },
+  "g4dn.12xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 22,
+   "maximumNetworkInterfaces": 8
+  },
+  "g4dn.16xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 4
+  },
+  "g4dn.2xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 3
+  },
+  "g4dn.4xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 3
+  },
+  "g4dn.8xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 4
+  },
+  "g4dn.metal": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 31,
+   "maximumNetworkInterfaces": 15
+  },
+  "g4dn.xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 3
+  },
+  "g5.12xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 22,
+   "maximumNetworkInterfaces": 15
+  },
+  "g5.16xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 8
+  },
+  "g5.24xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 22,
+   "maximumNetworkInterfaces": 15
+  },
+  "g5.2xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 4
+  },
+  "g5.48xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 9,
+   "maximumNetworkInterfaces": 7
+  },
+  "g5.4xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 8
+  },
+  "g5.8xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 8
+  },
+  "g5.xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 4
+  },
+  "g5g.16xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 15
+  },
+  "g5g.2xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 4
+  },
+  "g5g.4xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 8
+  },
+  "g5g.8xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 8
+  },
+  "g5g.metal": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 31,
+   "maximumNetworkInterfaces": 15
+  },
+  "g5g.xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 4
+  },
+  "g6.12xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "g6.16xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 48,
+   "maximumNetworkInterfaces": 15
+  },
+  "g6.24xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 15
+  },
+  "g6.2xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "g6.48xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 15
+  },
+  "g6.4xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "g6.8xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "g6.xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "g6e.12xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 10
+  },
+  "g6e.16xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 48,
+   "maximumNetworkInterfaces": 15
+  },
+  "g6e.24xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 20
+  },
+  "g6e.2xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "g6e.48xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 40
+  },
+  "g6e.4xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "g6e.8xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "g6e.xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "g6f.2xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "g6f.4xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "g6f.large": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 2
+  },
+  "g6f.xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "g7.12xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 12
+  },
+  "g7.24xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 24
+  },
+  "g7.2xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "g7.48xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 24
+  },
+  "g7.4xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "g7.8xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 10
+  },
+  "g7e.12xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 10
+  },
+  "g7e.24xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 20
+  },
+  "g7e.2xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "g7e.48xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 40
+  },
+  "g7e.4xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "g7e.8xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "gr6.4xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "gr6.8xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "gr6f.4xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "h1.16xlarge": {
+   "attachmentLimitType": "xen",
+   "hypervisor": "xen",
+   "maximumEbsAttachments": 40,
+   "maximumNetworkInterfaces": 8
+  },
+  "h1.2xlarge": {
+   "attachmentLimitType": "xen",
+   "hypervisor": "xen",
+   "maximumEbsAttachments": 40,
+   "maximumNetworkInterfaces": 4
+  },
+  "h1.4xlarge": {
+   "attachmentLimitType": "xen",
+   "hypervisor": "xen",
+   "maximumEbsAttachments": 40,
+   "maximumNetworkInterfaces": 8
+  },
+  "h1.8xlarge": {
+   "attachmentLimitType": "xen",
+   "hypervisor": "xen",
+   "maximumEbsAttachments": 40,
+   "maximumNetworkInterfaces": 8
+  },
+  "hpc6a.48xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 2
+  },
+  "hpc6id.32xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 23,
+   "maximumNetworkInterfaces": 2
+  },
+  "hpc7a.12xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "hpc7a.24xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "hpc7a.48xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "hpc7a.96xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "hpc7g.16xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "hpc7g.4xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "hpc7g.8xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "hpc8a.96xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "i2.2xlarge": {
+   "attachmentLimitType": "xen",
+   "hypervisor": "xen",
+   "maximumEbsAttachments": 40,
+   "maximumNetworkInterfaces": 4
+  },
+  "i2.4xlarge": {
+   "attachmentLimitType": "xen",
+   "hypervisor": "xen",
+   "maximumEbsAttachments": 40,
+   "maximumNetworkInterfaces": 8
+  },
+  "i2.8xlarge": {
+   "maximumNetworkInterfaces": 8
+  },
+  "i2.xlarge": {
+   "attachmentLimitType": "xen",
+   "hypervisor": "xen",
+   "maximumEbsAttachments": 40,
+   "maximumNetworkInterfaces": 4
+  },
+  "i3.16xlarge": {
+   "attachmentLimitType": "xen",
+   "hypervisor": "xen",
+   "maximumEbsAttachments": 40,
+   "maximumNetworkInterfaces": 15
+  },
+  "i3.2xlarge": {
+   "attachmentLimitType": "xen",
+   "hypervisor": "xen",
+   "maximumEbsAttachments": 40,
+   "maximumNetworkInterfaces": 4
+  },
+  "i3.4xlarge": {
+   "attachmentLimitType": "xen",
+   "hypervisor": "xen",
+   "maximumEbsAttachments": 40,
+   "maximumNetworkInterfaces": 8
+  },
+  "i3.8xlarge": {
+   "attachmentLimitType": "xen",
+   "hypervisor": "xen",
+   "maximumEbsAttachments": 40,
+   "maximumNetworkInterfaces": 8
+  },
+  "i3.large": {
+   "attachmentLimitType": "xen",
+   "hypervisor": "xen",
+   "maximumEbsAttachments": 40,
+   "maximumNetworkInterfaces": 3
+  },
+  "i3.metal": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 31,
+   "maximumNetworkInterfaces": 15
+  },
+  "i3.xlarge": {
+   "attachmentLimitType": "xen",
+   "hypervisor": "xen",
+   "maximumEbsAttachments": 40,
+   "maximumNetworkInterfaces": 4
+  },
+  "i3en.12xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 23,
+   "maximumNetworkInterfaces": 8
+  },
+  "i3en.24xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 19,
+   "maximumNetworkInterfaces": 15
+  },
+  "i3en.2xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 4
+  },
+  "i3en.3xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 4
+  },
+  "i3en.6xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 8
+  },
+  "i3en.large": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 3
+  },
+  "i3en.metal": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 31,
+   "maximumNetworkInterfaces": 15
+  },
+  "i3en.xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 4
+  },
+  "i4g.16xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 23,
+   "maximumNetworkInterfaces": 15
+  },
+  "i4g.2xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 4
+  },
+  "i4g.4xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 8
+  },
+  "i4g.8xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 8
+  },
+  "i4g.large": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 3
+  },
+  "i4g.xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 4
+  },
+  "i4i.12xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 24,
+   "maximumNetworkInterfaces": 8
+  },
+  "i4i.16xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 23,
+   "maximumNetworkInterfaces": 15
+  },
+  "i4i.24xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 21,
+   "maximumNetworkInterfaces": 15
+  },
+  "i4i.2xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 4
+  },
+  "i4i.32xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 19,
+   "maximumNetworkInterfaces": 15
+  },
+  "i4i.4xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 8
+  },
+  "i4i.8xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 8
+  },
+  "i4i.large": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 3
+  },
+  "i4i.metal": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 31,
+   "maximumNetworkInterfaces": 15
+  },
+  "i4i.xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 4
+  },
+  "i7i.12xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "i7i.16xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 48,
+   "maximumNetworkInterfaces": 15
+  },
+  "i7i.24xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 15
+  },
+  "i7i.2xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "i7i.48xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 15
+  },
+  "i7i.4xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "i7i.8xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "i7i.large": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 3
+  },
+  "i7i.metal-24xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 39,
+   "maximumNetworkInterfaces": 15
+  },
+  "i7i.metal-48xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 79,
+   "maximumNetworkInterfaces": 15
+  },
+  "i7i.xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "i7ie.12xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "i7ie.18xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 48,
+   "maximumNetworkInterfaces": 15
+  },
+  "i7ie.24xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 15
+  },
+  "i7ie.2xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "i7ie.3xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "i7ie.48xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 15
+  },
+  "i7ie.6xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "i7ie.large": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 3
+  },
+  "i7ie.metal-24xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 39,
+   "maximumNetworkInterfaces": 15
+  },
+  "i7ie.metal-48xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 79,
+   "maximumNetworkInterfaces": 15
+  },
+  "i7ie.xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "i8g.12xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "i8g.16xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 48,
+   "maximumNetworkInterfaces": 15
+  },
+  "i8g.24xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 15
+  },
+  "i8g.2xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "i8g.48xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 15
+  },
+  "i8g.4xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "i8g.8xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "i8g.large": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 3
+  },
+  "i8g.metal-24xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 39,
+   "maximumNetworkInterfaces": 15
+  },
+  "i8g.metal-48xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 79,
+   "maximumNetworkInterfaces": 15
+  },
+  "i8g.xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "i8ge.12xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 12
+  },
+  "i8ge.18xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 48,
+   "maximumNetworkInterfaces": 16
+  },
+  "i8ge.24xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 16
+  },
+  "i8ge.2xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "i8ge.3xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 6
+  },
+  "i8ge.48xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 24
+  },
+  "i8ge.6xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 10
+  },
+  "i8ge.large": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 3
+  },
+  "i8ge.metal-24xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 39,
+   "maximumNetworkInterfaces": 16
+  },
+  "i8ge.metal-48xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 79,
+   "maximumNetworkInterfaces": 24
+  },
+  "i8ge.xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "i9g.12xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 12
+  },
+  "i9g.16xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 48,
+   "maximumNetworkInterfaces": 15
+  },
+  "i9g.24xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 15
+  },
+  "i9g.2xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "i9g.48xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 24
+  },
+  "i9g.4xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "i9g.8xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "i9g.large": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 3
+  },
+  "i9g.metal-48xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 79,
+   "maximumNetworkInterfaces": 24
+  },
+  "i9g.xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "i9ge.12xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 12
+  },
+  "i9ge.18xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 48,
+   "maximumNetworkInterfaces": 16
+  },
+  "i9ge.24xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 16
+  },
+  "i9ge.2xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "i9ge.3xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 6
+  },
+  "i9ge.48xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 24
+  },
+  "i9ge.6xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 10
+  },
+  "i9ge.large": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 3
+  },
+  "i9ge.metal-48xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 79,
+   "maximumNetworkInterfaces": 24
+  },
+  "i9ge.xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "im4gn.16xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 23,
+   "maximumNetworkInterfaces": 15
+  },
+  "im4gn.2xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 4
+  },
+  "im4gn.4xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 8
+  },
+  "im4gn.8xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 8
+  },
+  "im4gn.large": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 3
+  },
+  "im4gn.xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 4
+  },
+  "inf1.24xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 11,
+   "maximumNetworkInterfaces": 11
+  },
+  "inf1.2xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 4
+  },
+  "inf1.6xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 23,
+   "maximumNetworkInterfaces": 8
+  },
+  "inf1.xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 4
+  },
+  "inf2.24xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 28,
+   "maximumNetworkInterfaces": 15
+  },
+  "inf2.48xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 28,
+   "maximumNetworkInterfaces": 15
+  },
+  "inf2.8xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 8
+  },
+  "inf2.xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 4
+  },
+  "is4gen.2xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 4
+  },
+  "is4gen.4xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 8
+  },
+  "is4gen.8xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 23,
+   "maximumNetworkInterfaces": 8
+  },
+  "is4gen.large": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 3
+  },
+  "is4gen.medium": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 2
+  },
+  "is4gen.xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 4
+  },
+  "m1.large": {
+   "attachmentLimitType": "xen",
+   "hypervisor": "xen",
+   "maximumEbsAttachments": 39,
+   "maximumNetworkInterfaces": 3
+  },
+  "m1.medium": {
+   "maximumNetworkInterfaces": 2
+  },
+  "m1.small": {
+   "maximumNetworkInterfaces": 2
+  },
+  "m1.xlarge": {
+   "attachmentLimitType": "xen",
+   "hypervisor": "xen",
+   "maximumEbsAttachments": 39,
+   "maximumNetworkInterfaces": 4
+  },
+  "m2.2xlarge": {
+   "attachmentLimitType": "xen",
+   "hypervisor": "xen",
+   "maximumEbsAttachments": 39,
+   "maximumNetworkInterfaces": 4
+  },
+  "m2.4xlarge": {
+   "attachmentLimitType": "xen",
+   "hypervisor": "xen",
+   "maximumEbsAttachments": 39,
+   "maximumNetworkInterfaces": 8
+  },
+  "m2.xlarge": {
+   "maximumNetworkInterfaces": 4
+  },
+  "m3.2xlarge": {
+   "attachmentLimitType": "xen",
+   "hypervisor": "xen",
+   "maximumEbsAttachments": 39,
+   "maximumNetworkInterfaces": 4
+  },
+  "m3.large": {
+   "maximumNetworkInterfaces": 3
+  },
+  "m3.medium": {
+   "maximumNetworkInterfaces": 2
+  },
+  "m3.xlarge": {
+   "attachmentLimitType": "xen",
+   "hypervisor": "xen",
+   "maximumEbsAttachments": 39,
+   "maximumNetworkInterfaces": 4
+  },
+  "m4.10xlarge": {
+   "attachmentLimitType": "xen",
+   "hypervisor": "xen",
+   "maximumEbsAttachments": 40,
+   "maximumNetworkInterfaces": 8
+  },
+  "m4.16xlarge": {
+   "attachmentLimitType": "xen",
+   "hypervisor": "xen",
+   "maximumEbsAttachments": 40,
+   "maximumNetworkInterfaces": 8
+  },
+  "m4.2xlarge": {
+   "attachmentLimitType": "xen",
+   "hypervisor": "xen",
+   "maximumEbsAttachments": 40,
+   "maximumNetworkInterfaces": 4
+  },
+  "m4.4xlarge": {
+   "attachmentLimitType": "xen",
+   "hypervisor": "xen",
+   "maximumEbsAttachments": 40,
+   "maximumNetworkInterfaces": 8
+  },
+  "m4.large": {
+   "attachmentLimitType": "xen",
+   "hypervisor": "xen",
+   "maximumEbsAttachments": 40,
+   "maximumNetworkInterfaces": 2
+  },
+  "m4.xlarge": {
+   "attachmentLimitType": "xen",
+   "hypervisor": "xen",
+   "maximumEbsAttachments": 40,
+   "maximumNetworkInterfaces": 4
+  },
+  "m5.12xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "m5.16xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 15
+  },
+  "m5.24xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 15
+  },
+  "m5.2xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "m5.4xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "m5.8xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "m5.large": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 3
+  },
+  "m5.metal": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 31,
+   "maximumNetworkInterfaces": 15
+  },
+  "m5.xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "m5a.12xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "m5a.16xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 15
+  },
+  "m5a.24xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 15
+  },
+  "m5a.2xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "m5a.4xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "m5a.8xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "m5a.large": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 3
+  },
+  "m5a.xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "m5ad.12xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 8
+  },
+  "m5ad.16xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 23,
+   "maximumNetworkInterfaces": 15
+  },
+  "m5ad.24xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 23,
+   "maximumNetworkInterfaces": 15
+  },
+  "m5ad.2xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 4
+  },
+  "m5ad.4xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 8
+  },
+  "m5ad.8xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 8
+  },
+  "m5ad.large": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 3
+  },
+  "m5ad.xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 4
+  },
+  "m5d.12xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 8
+  },
+  "m5d.16xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 23,
+   "maximumNetworkInterfaces": 15
+  },
+  "m5d.24xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 23,
+   "maximumNetworkInterfaces": 15
+  },
+  "m5d.2xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 4
+  },
+  "m5d.4xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 8
+  },
+  "m5d.8xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 8
+  },
+  "m5d.large": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 3
+  },
+  "m5d.metal": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 31,
+   "maximumNetworkInterfaces": 15
+  },
+  "m5d.xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 4
+  },
+  "m5dn.12xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 8
+  },
+  "m5dn.16xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 23,
+   "maximumNetworkInterfaces": 15
+  },
+  "m5dn.24xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 23,
+   "maximumNetworkInterfaces": 15
+  },
+  "m5dn.2xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 4
+  },
+  "m5dn.4xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 8
+  },
+  "m5dn.8xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 8
+  },
+  "m5dn.large": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 3
+  },
+  "m5dn.metal": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 31,
+   "maximumNetworkInterfaces": 15
+  },
+  "m5dn.xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 4
+  },
+  "m5n.12xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "m5n.16xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 15
+  },
+  "m5n.24xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 15
+  },
+  "m5n.2xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "m5n.4xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "m5n.8xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "m5n.large": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 3
+  },
+  "m5n.metal": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 31,
+   "maximumNetworkInterfaces": 15
+  },
+  "m5n.xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "m5zn.12xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 15
+  },
+  "m5zn.2xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "m5zn.3xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "m5zn.6xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "m5zn.large": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 3
+  },
+  "m5zn.metal": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 31,
+   "maximumNetworkInterfaces": 15
+  },
+  "m5zn.xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "m6a.12xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "m6a.16xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 15
+  },
+  "m6a.24xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 15
+  },
+  "m6a.2xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "m6a.32xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 15
+  },
+  "m6a.48xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 15
+  },
+  "m6a.4xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "m6a.8xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "m6a.large": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 3
+  },
+  "m6a.metal": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 31,
+   "maximumNetworkInterfaces": 15
+  },
+  "m6a.xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "m6g.12xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "m6g.16xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 15
+  },
+  "m6g.2xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "m6g.4xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "m6g.8xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "m6g.large": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 3
+  },
+  "m6g.medium": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 2
+  },
+  "m6g.metal": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 31,
+   "maximumNetworkInterfaces": 15
+  },
+  "m6g.xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "m6gd.12xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 8
+  },
+  "m6gd.16xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 15
+  },
+  "m6gd.2xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 4
+  },
+  "m6gd.4xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 8
+  },
+  "m6gd.8xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 8
+  },
+  "m6gd.large": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 3
+  },
+  "m6gd.medium": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 2
+  },
+  "m6gd.metal": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 31,
+   "maximumNetworkInterfaces": 15
+  },
+  "m6gd.xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 4
+  },
+  "m6i.12xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "m6i.16xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 15
+  },
+  "m6i.24xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 15
+  },
+  "m6i.2xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "m6i.32xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 15
+  },
+  "m6i.4xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "m6i.8xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "m6i.large": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 3
+  },
+  "m6i.metal": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 31,
+   "maximumNetworkInterfaces": 15
+  },
+  "m6i.xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "m6id.12xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 8
+  },
+  "m6id.16xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 15
+  },
+  "m6id.24xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 23,
+   "maximumNetworkInterfaces": 15
+  },
+  "m6id.2xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 4
+  },
+  "m6id.32xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 23,
+   "maximumNetworkInterfaces": 15
+  },
+  "m6id.4xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 8
+  },
+  "m6id.8xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 8
+  },
+  "m6id.large": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 3
+  },
+  "m6id.metal": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 31,
+   "maximumNetworkInterfaces": 15
+  },
+  "m6id.xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 4
+  },
+  "m6idn.12xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 8
+  },
+  "m6idn.16xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 15
+  },
+  "m6idn.24xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 23,
+   "maximumNetworkInterfaces": 15
+  },
+  "m6idn.2xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 4
+  },
+  "m6idn.32xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 23,
+   "maximumNetworkInterfaces": 16
+  },
+  "m6idn.4xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 8
+  },
+  "m6idn.8xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 8
+  },
+  "m6idn.large": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 3
+  },
+  "m6idn.metal": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 31,
+   "maximumNetworkInterfaces": 16
+  },
+  "m6idn.xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 4
+  },
+  "m6in.12xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "m6in.16xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 15
+  },
+  "m6in.24xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 15
+  },
+  "m6in.2xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "m6in.32xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 16
+  },
+  "m6in.4xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "m6in.8xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "m6in.large": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 3
+  },
+  "m6in.metal": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 31,
+   "maximumNetworkInterfaces": 16
+  },
+  "m6in.xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "m7a.12xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "m7a.16xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 48,
+   "maximumNetworkInterfaces": 15
+  },
+  "m7a.24xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 15
+  },
+  "m7a.2xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "m7a.32xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 88,
+   "maximumNetworkInterfaces": 15
+  },
+  "m7a.48xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 15
+  },
+  "m7a.4xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "m7a.8xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "m7a.large": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 3
+  },
+  "m7a.medium": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 2
+  },
+  "m7a.metal-48xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 79,
+   "maximumNetworkInterfaces": 15
+  },
+  "m7a.xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "m7g.12xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "m7g.16xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 15
+  },
+  "m7g.2xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "m7g.4xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "m7g.8xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "m7g.large": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 3
+  },
+  "m7g.medium": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 2
+  },
+  "m7g.metal": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 31,
+   "maximumNetworkInterfaces": 15
+  },
+  "m7g.xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "m7gd.12xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 8
+  },
+  "m7gd.16xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 15
+  },
+  "m7gd.2xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 4
+  },
+  "m7gd.4xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 8
+  },
+  "m7gd.8xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 8
+  },
+  "m7gd.large": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 3
+  },
+  "m7gd.medium": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 2
+  },
+  "m7gd.metal": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 31,
+   "maximumNetworkInterfaces": 15
+  },
+  "m7gd.xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 4
+  },
+  "m7i-flex.12xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "m7i-flex.16xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 48,
+   "maximumNetworkInterfaces": 15
+  },
+  "m7i-flex.2xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "m7i-flex.4xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "m7i-flex.8xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "m7i-flex.large": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 3
+  },
+  "m7i-flex.xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "m7i.12xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "m7i.16xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 48,
+   "maximumNetworkInterfaces": 15
+  },
+  "m7i.24xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 15
+  },
+  "m7i.2xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "m7i.48xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 15
+  },
+  "m7i.4xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "m7i.8xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "m7i.large": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 3
+  },
+  "m7i.metal-24xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 39,
+   "maximumNetworkInterfaces": 15
+  },
+  "m7i.metal-48xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 79,
+   "maximumNetworkInterfaces": 15
+  },
+  "m7i.xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "m8a.12xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 12
+  },
+  "m8a.16xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 48,
+   "maximumNetworkInterfaces": 16
+  },
+  "m8a.24xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 16
+  },
+  "m8a.2xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "m8a.48xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 24
+  },
+  "m8a.4xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "m8a.8xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 10
+  },
+  "m8a.large": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 3
+  },
+  "m8a.medium": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 2
+  },
+  "m8a.metal-24xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 16
+  },
+  "m8a.metal-48xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 79,
+   "maximumNetworkInterfaces": 24
+  },
+  "m8a.xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "m8azn.12xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 16
+  },
+  "m8azn.24xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 16
+  },
+  "m8azn.3xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "m8azn.6xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "m8azn.large": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "m8azn.medium": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 3
+  },
+  "m8azn.metal-12xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 16
+  },
+  "m8azn.metal-24xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 79,
+   "maximumNetworkInterfaces": 16
+  },
+  "m8azn.xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "m8g.12xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "m8g.16xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 48,
+   "maximumNetworkInterfaces": 15
+  },
+  "m8g.24xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 15
+  },
+  "m8g.2xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "m8g.48xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 15
+  },
+  "m8g.4xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "m8g.8xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "m8g.large": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 3
+  },
+  "m8g.medium": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 2
+  },
+  "m8g.metal-24xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 39,
+   "maximumNetworkInterfaces": 15
+  },
+  "m8g.metal-48xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 79,
+   "maximumNetworkInterfaces": 15
+  },
+  "m8g.xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "m8gb.12xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 12
+  },
+  "m8gb.16xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 48,
+   "maximumNetworkInterfaces": 16
+  },
+  "m8gb.24xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 24
+  },
+  "m8gb.2xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "m8gb.48xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 24
+  },
+  "m8gb.4xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "m8gb.8xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 10
+  },
+  "m8gb.large": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 3
+  },
+  "m8gb.medium": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 2
+  },
+  "m8gb.metal-24xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 39,
+   "maximumNetworkInterfaces": 24
+  },
+  "m8gb.metal-48xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 78,
+   "maximumNetworkInterfaces": 24
+  },
+  "m8gb.xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "m8gd.12xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "m8gd.16xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 48,
+   "maximumNetworkInterfaces": 15
+  },
+  "m8gd.24xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 15
+  },
+  "m8gd.2xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "m8gd.48xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 15
+  },
+  "m8gd.4xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "m8gd.8xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "m8gd.large": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 3
+  },
+  "m8gd.medium": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 2
+  },
+  "m8gd.metal-24xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 39,
+   "maximumNetworkInterfaces": 15
+  },
+  "m8gd.metal-48xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 79,
+   "maximumNetworkInterfaces": 15
+  },
+  "m8gd.xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "m8gn.12xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 12
+  },
+  "m8gn.16xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 48,
+   "maximumNetworkInterfaces": 16
+  },
+  "m8gn.24xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 24
+  },
+  "m8gn.2xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "m8gn.48xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 24
+  },
+  "m8gn.4xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "m8gn.8xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 10
+  },
+  "m8gn.large": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 3
+  },
+  "m8gn.medium": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 2
+  },
+  "m8gn.metal-24xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 39,
+   "maximumNetworkInterfaces": 24
+  },
+  "m8gn.metal-48xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 78,
+   "maximumNetworkInterfaces": 24
+  },
+  "m8gn.xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "m8i-flex.12xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 12
+  },
+  "m8i-flex.16xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 48,
+   "maximumNetworkInterfaces": 16
+  },
+  "m8i-flex.2xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "m8i-flex.4xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "m8i-flex.8xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 10
+  },
+  "m8i-flex.large": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 3
+  },
+  "m8i-flex.xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "m8i.12xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 12
+  },
+  "m8i.16xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 48,
+   "maximumNetworkInterfaces": 16
+  },
+  "m8i.24xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 16
+  },
+  "m8i.2xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "m8i.32xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 88,
+   "maximumNetworkInterfaces": 24
+  },
+  "m8i.48xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 24
+  },
+  "m8i.4xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "m8i.8xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 10
+  },
+  "m8i.96xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 24
+  },
+  "m8i.large": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 3
+  },
+  "m8i.metal-48xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 24
+  },
+  "m8i.metal-96xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 79,
+   "maximumNetworkInterfaces": 24
+  },
+  "m8i.xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "m8ib.12xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 12
+  },
+  "m8ib.16xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 48,
+   "maximumNetworkInterfaces": 16
+  },
+  "m8ib.24xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 16
+  },
+  "m8ib.2xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "m8ib.32xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 88,
+   "maximumNetworkInterfaces": 16
+  },
+  "m8ib.48xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 24
+  },
+  "m8ib.4xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "m8ib.8xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "m8ib.96xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 24
+  },
+  "m8ib.large": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "m8ib.metal-48xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 24
+  },
+  "m8ib.metal-96xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 78,
+   "maximumNetworkInterfaces": 24
+  },
+  "m8ib.xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "m8id.12xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 12
+  },
+  "m8id.16xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 48,
+   "maximumNetworkInterfaces": 16
+  },
+  "m8id.24xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 16
+  },
+  "m8id.2xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "m8id.32xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 88,
+   "maximumNetworkInterfaces": 24
+  },
+  "m8id.48xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 24
+  },
+  "m8id.4xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "m8id.8xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 10
+  },
+  "m8id.96xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 24
+  },
+  "m8id.large": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 3
+  },
+  "m8id.metal-48xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 24
+  },
+  "m8id.metal-96xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 79,
+   "maximumNetworkInterfaces": 24
+  },
+  "m8id.xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "m8idb.12xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 12
+  },
+  "m8idb.16xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 48,
+   "maximumNetworkInterfaces": 16
+  },
+  "m8idb.24xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 16
+  },
+  "m8idb.2xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "m8idb.32xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 88,
+   "maximumNetworkInterfaces": 16
+  },
+  "m8idb.48xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 24
+  },
+  "m8idb.4xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "m8idb.8xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "m8idb.96xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 24
+  },
+  "m8idb.large": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "m8idb.metal-48xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 24
+  },
+  "m8idb.metal-96xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 78,
+   "maximumNetworkInterfaces": 24
+  },
+  "m8idb.xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "m8idn.12xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 12
+  },
+  "m8idn.16xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 48,
+   "maximumNetworkInterfaces": 16
+  },
+  "m8idn.24xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 16
+  },
+  "m8idn.2xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "m8idn.32xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 88,
+   "maximumNetworkInterfaces": 16
+  },
+  "m8idn.48xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 24
+  },
+  "m8idn.4xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "m8idn.8xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "m8idn.96xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 24
+  },
+  "m8idn.large": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "m8idn.metal-48xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 24
+  },
+  "m8idn.metal-96xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 78,
+   "maximumNetworkInterfaces": 24
+  },
+  "m8idn.xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "m8in.12xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 12
+  },
+  "m8in.16xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 48,
+   "maximumNetworkInterfaces": 16
+  },
+  "m8in.24xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 16
+  },
+  "m8in.2xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "m8in.32xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 88,
+   "maximumNetworkInterfaces": 16
+  },
+  "m8in.48xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 24
+  },
+  "m8in.4xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "m8in.8xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "m8in.96xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 24
+  },
+  "m8in.large": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "m8in.metal-48xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 24
+  },
+  "m8in.metal-96xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 78,
+   "maximumNetworkInterfaces": 24
+  },
+  "m8in.xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "m8ine.12xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 12
+  },
+  "m8ine.2xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "m8ine.4xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "m8ine.8xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "m8ine.large": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "m8ine.xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "m9g.12xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 12
+  },
+  "m9g.16xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 48,
+   "maximumNetworkInterfaces": 16
+  },
+  "m9g.24xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 24
+  },
+  "m9g.2xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "m9g.48xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 24
+  },
+  "m9g.4xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "m9g.8xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 10
+  },
+  "m9g.large": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 3
+  },
+  "m9g.medium": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 2
+  },
+  "m9g.metal-48xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 79,
+   "maximumNetworkInterfaces": 24
+  },
+  "m9g.xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "m9gd.12xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 12
+  },
+  "m9gd.16xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 48,
+   "maximumNetworkInterfaces": 16
+  },
+  "m9gd.24xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 24
+  },
+  "m9gd.2xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "m9gd.48xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 24
+  },
+  "m9gd.4xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "m9gd.8xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 10
+  },
+  "m9gd.large": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 3
+  },
+  "m9gd.medium": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 2
+  },
+  "m9gd.metal-48xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 79,
+   "maximumNetworkInterfaces": 24
+  },
+  "m9gd.xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "mac-m3ultra.metal": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 10,
+   "maximumNetworkInterfaces": 8
+  },
+  "mac-m4.metal": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 31,
+   "maximumNetworkInterfaces": 8
+  },
+  "mac-m4max.metal": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 10,
+   "maximumNetworkInterfaces": 8
+  },
+  "mac-m4pro.metal": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 31,
+   "maximumNetworkInterfaces": 8
+  },
+  "mac1.metal": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 16,
+   "maximumNetworkInterfaces": 8
+  },
+  "mac2-m1ultra.metal": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 10,
+   "maximumNetworkInterfaces": 8
+  },
+  "mac2-m2.metal": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 10,
+   "maximumNetworkInterfaces": 8
+  },
+  "mac2-m2pro.metal": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 10,
+   "maximumNetworkInterfaces": 8
+  },
+  "mac2.metal": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 10,
+   "maximumNetworkInterfaces": 8
+  },
+  "p3dn.24xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 17,
+   "maximumNetworkInterfaces": 15
+  },
+  "p4d.24xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 28,
+   "maximumNetworkInterfaces": 60
+  },
+  "p4de.24xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 28,
+   "maximumNetworkInterfaces": 60
+  },
+  "p5.48xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 64
+  },
+  "p5.4xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "p5e.48xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 64
+  },
+  "p5en.48xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 64
+  },
+  "p6-b200.48xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 32
+  },
+  "p6-b300.48xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 68
+  },
+  "p6e-gb200.36xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 39
+  },
+  "p7-rubin.48xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 32
+  },
+  "p7-verarubin.88xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "p7n-verarubin.88xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 16
+  },
+  "r3.2xlarge": {
+   "attachmentLimitType": "xen",
+   "hypervisor": "xen",
+   "maximumEbsAttachments": 39,
+   "maximumNetworkInterfaces": 4
+  },
+  "r3.4xlarge": {
+   "attachmentLimitType": "xen",
+   "hypervisor": "xen",
+   "maximumEbsAttachments": 39,
+   "maximumNetworkInterfaces": 8
+  },
+  "r3.8xlarge": {
+   "maximumNetworkInterfaces": 8
+  },
+  "r3.large": {
+   "maximumNetworkInterfaces": 3
+  },
+  "r3.xlarge": {
+   "attachmentLimitType": "xen",
+   "hypervisor": "xen",
+   "maximumEbsAttachments": 39,
+   "maximumNetworkInterfaces": 4
+  },
+  "r4.16xlarge": {
+   "attachmentLimitType": "xen",
+   "hypervisor": "xen",
+   "maximumEbsAttachments": 40,
+   "maximumNetworkInterfaces": 15
+  },
+  "r4.2xlarge": {
+   "attachmentLimitType": "xen",
+   "hypervisor": "xen",
+   "maximumEbsAttachments": 40,
+   "maximumNetworkInterfaces": 4
+  },
+  "r4.4xlarge": {
+   "attachmentLimitType": "xen",
+   "hypervisor": "xen",
+   "maximumEbsAttachments": 40,
+   "maximumNetworkInterfaces": 8
+  },
+  "r4.8xlarge": {
+   "attachmentLimitType": "xen",
+   "hypervisor": "xen",
+   "maximumEbsAttachments": 40,
+   "maximumNetworkInterfaces": 8
+  },
+  "r4.large": {
+   "attachmentLimitType": "xen",
+   "hypervisor": "xen",
+   "maximumEbsAttachments": 40,
+   "maximumNetworkInterfaces": 3
+  },
+  "r4.xlarge": {
+   "attachmentLimitType": "xen",
+   "hypervisor": "xen",
+   "maximumEbsAttachments": 40,
+   "maximumNetworkInterfaces": 4
+  },
+  "r5.12xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "r5.16xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 15
+  },
+  "r5.24xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 15
+  },
+  "r5.2xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "r5.4xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "r5.8xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "r5.large": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 3
+  },
+  "r5.metal": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 31,
+   "maximumNetworkInterfaces": 15
+  },
+  "r5.xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "r5a.12xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "r5a.16xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 15
+  },
+  "r5a.24xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 15
+  },
+  "r5a.2xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "r5a.4xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "r5a.8xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "r5a.large": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 3
+  },
+  "r5a.xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "r5ad.12xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 8
+  },
+  "r5ad.16xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 23,
+   "maximumNetworkInterfaces": 15
+  },
+  "r5ad.24xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 23,
+   "maximumNetworkInterfaces": 15
+  },
+  "r5ad.2xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 4
+  },
+  "r5ad.4xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 8
+  },
+  "r5ad.8xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 8
+  },
+  "r5ad.large": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 3
+  },
+  "r5ad.xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 4
+  },
+  "r5b.12xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "r5b.16xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 15
+  },
+  "r5b.24xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 15
+  },
+  "r5b.2xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "r5b.4xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "r5b.8xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "r5b.large": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 3
+  },
+  "r5b.metal": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 31,
+   "maximumNetworkInterfaces": 15
+  },
+  "r5b.xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "r5d.12xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 8
+  },
+  "r5d.16xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 23,
+   "maximumNetworkInterfaces": 15
+  },
+  "r5d.24xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 23,
+   "maximumNetworkInterfaces": 15
+  },
+  "r5d.2xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 4
+  },
+  "r5d.4xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 8
+  },
+  "r5d.8xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 8
+  },
+  "r5d.large": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 3
+  },
+  "r5d.metal": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 31,
+   "maximumNetworkInterfaces": 15
+  },
+  "r5d.xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 4
+  },
+  "r5dn.12xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 8
+  },
+  "r5dn.16xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 23,
+   "maximumNetworkInterfaces": 15
+  },
+  "r5dn.24xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 23,
+   "maximumNetworkInterfaces": 15
+  },
+  "r5dn.2xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 4
+  },
+  "r5dn.4xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 8
+  },
+  "r5dn.8xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 8
+  },
+  "r5dn.large": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 3
+  },
+  "r5dn.metal": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 31,
+   "maximumNetworkInterfaces": 15
+  },
+  "r5dn.xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 4
+  },
+  "r5n.12xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "r5n.16xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 15
+  },
+  "r5n.24xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 15
+  },
+  "r5n.2xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "r5n.4xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "r5n.8xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "r5n.large": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 3
+  },
+  "r5n.metal": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 31,
+   "maximumNetworkInterfaces": 15
+  },
+  "r5n.xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "r6a.12xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "r6a.16xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 15
+  },
+  "r6a.24xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 15
+  },
+  "r6a.2xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "r6a.32xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 15
+  },
+  "r6a.48xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 15
+  },
+  "r6a.4xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "r6a.8xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "r6a.large": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 3
+  },
+  "r6a.metal": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 31,
+   "maximumNetworkInterfaces": 15
+  },
+  "r6a.xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "r6g.12xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "r6g.16xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 15
+  },
+  "r6g.2xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "r6g.4xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "r6g.8xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "r6g.large": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 3
+  },
+  "r6g.medium": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 2
+  },
+  "r6g.metal": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 31,
+   "maximumNetworkInterfaces": 15
+  },
+  "r6g.xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "r6gd.12xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 8
+  },
+  "r6gd.16xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 15
+  },
+  "r6gd.2xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 4
+  },
+  "r6gd.4xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 8
+  },
+  "r6gd.8xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 8
+  },
+  "r6gd.large": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 3
+  },
+  "r6gd.medium": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 2
+  },
+  "r6gd.metal": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 31,
+   "maximumNetworkInterfaces": 15
+  },
+  "r6gd.xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 4
+  },
+  "r6i.12xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "r6i.16xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 15
+  },
+  "r6i.24xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 15
+  },
+  "r6i.2xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "r6i.32xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 15
+  },
+  "r6i.4xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "r6i.8xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "r6i.large": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 3
+  },
+  "r6i.metal": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 31,
+   "maximumNetworkInterfaces": 15
+  },
+  "r6i.xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "r6id.12xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 8
+  },
+  "r6id.16xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 15
+  },
+  "r6id.24xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 23,
+   "maximumNetworkInterfaces": 15
+  },
+  "r6id.2xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 4
+  },
+  "r6id.32xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 23,
+   "maximumNetworkInterfaces": 15
+  },
+  "r6id.4xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 8
+  },
+  "r6id.8xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 8
+  },
+  "r6id.large": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 3
+  },
+  "r6id.metal": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 31,
+   "maximumNetworkInterfaces": 15
+  },
+  "r6id.xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 4
+  },
+  "r6idn.12xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 8
+  },
+  "r6idn.16xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 15
+  },
+  "r6idn.24xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 23,
+   "maximumNetworkInterfaces": 15
+  },
+  "r6idn.2xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 4
+  },
+  "r6idn.32xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 23,
+   "maximumNetworkInterfaces": 16
+  },
+  "r6idn.4xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 8
+  },
+  "r6idn.8xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 8
+  },
+  "r6idn.large": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 3
+  },
+  "r6idn.metal": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 31,
+   "maximumNetworkInterfaces": 16
+  },
+  "r6idn.xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 4
+  },
+  "r6in.12xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "r6in.16xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 15
+  },
+  "r6in.24xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 15
+  },
+  "r6in.2xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "r6in.32xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 16
+  },
+  "r6in.4xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "r6in.8xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "r6in.large": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 3
+  },
+  "r6in.metal": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 31,
+   "maximumNetworkInterfaces": 16
+  },
+  "r6in.xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "r7a.12xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "r7a.16xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 48,
+   "maximumNetworkInterfaces": 15
+  },
+  "r7a.24xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 15
+  },
+  "r7a.2xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "r7a.32xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 88,
+   "maximumNetworkInterfaces": 15
+  },
+  "r7a.48xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 15
+  },
+  "r7a.4xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "r7a.8xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "r7a.large": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 3
+  },
+  "r7a.medium": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 2
+  },
+  "r7a.metal-48xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 79,
+   "maximumNetworkInterfaces": 15
+  },
+  "r7a.xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "r7g.12xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "r7g.16xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 15
+  },
+  "r7g.2xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "r7g.4xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "r7g.8xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "r7g.large": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 3
+  },
+  "r7g.medium": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 2
+  },
+  "r7g.metal": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 31,
+   "maximumNetworkInterfaces": 15
+  },
+  "r7g.xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "r7gd.12xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 8
+  },
+  "r7gd.16xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 15
+  },
+  "r7gd.2xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 4
+  },
+  "r7gd.4xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 8
+  },
+  "r7gd.8xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 8
+  },
+  "r7gd.large": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 3
+  },
+  "r7gd.medium": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 2
+  },
+  "r7gd.metal": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 31,
+   "maximumNetworkInterfaces": 15
+  },
+  "r7gd.xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 4
+  },
+  "r7i.12xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "r7i.16xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 48,
+   "maximumNetworkInterfaces": 15
+  },
+  "r7i.24xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 15
+  },
+  "r7i.2xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "r7i.48xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 15
+  },
+  "r7i.4xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "r7i.8xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "r7i.large": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 3
+  },
+  "r7i.metal-24xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 39,
+   "maximumNetworkInterfaces": 15
+  },
+  "r7i.metal-48xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 79,
+   "maximumNetworkInterfaces": 15
+  },
+  "r7i.xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "r7iz.12xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "r7iz.16xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 48,
+   "maximumNetworkInterfaces": 15
+  },
+  "r7iz.2xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "r7iz.32xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 88,
+   "maximumNetworkInterfaces": 15
+  },
+  "r7iz.4xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "r7iz.8xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "r7iz.large": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 3
+  },
+  "r7iz.metal-16xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 39,
+   "maximumNetworkInterfaces": 15
+  },
+  "r7iz.metal-32xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 79,
+   "maximumNetworkInterfaces": 15
+  },
+  "r7iz.xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "r8a.12xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 12
+  },
+  "r8a.16xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 48,
+   "maximumNetworkInterfaces": 16
+  },
+  "r8a.24xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 16
+  },
+  "r8a.2xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "r8a.48xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 24
+  },
+  "r8a.4xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "r8a.8xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 10
+  },
+  "r8a.large": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 3
+  },
+  "r8a.medium": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 2
+  },
+  "r8a.metal-24xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 16
+  },
+  "r8a.metal-48xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 79,
+   "maximumNetworkInterfaces": 24
+  },
+  "r8a.xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "r8g.12xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "r8g.16xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 48,
+   "maximumNetworkInterfaces": 15
+  },
+  "r8g.24xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 15
+  },
+  "r8g.2xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "r8g.48xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 15
+  },
+  "r8g.4xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "r8g.8xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "r8g.large": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 3
+  },
+  "r8g.medium": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 2
+  },
+  "r8g.metal-24xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 39,
+   "maximumNetworkInterfaces": 15
+  },
+  "r8g.metal-48xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 79,
+   "maximumNetworkInterfaces": 15
+  },
+  "r8g.xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "r8gb.12xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 12
+  },
+  "r8gb.16xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 48,
+   "maximumNetworkInterfaces": 16
+  },
+  "r8gb.24xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 24
+  },
+  "r8gb.2xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "r8gb.48xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 24
+  },
+  "r8gb.4xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "r8gb.8xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 10
+  },
+  "r8gb.large": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 3
+  },
+  "r8gb.medium": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 2
+  },
+  "r8gb.metal-24xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 39,
+   "maximumNetworkInterfaces": 24
+  },
+  "r8gb.metal-48xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 78,
+   "maximumNetworkInterfaces": 24
+  },
+  "r8gb.xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "r8gd.12xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "r8gd.16xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 48,
+   "maximumNetworkInterfaces": 15
+  },
+  "r8gd.24xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 15
+  },
+  "r8gd.2xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "r8gd.48xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 15
+  },
+  "r8gd.4xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "r8gd.8xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "r8gd.large": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 3
+  },
+  "r8gd.medium": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 2
+  },
+  "r8gd.metal-24xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 39,
+   "maximumNetworkInterfaces": 15
+  },
+  "r8gd.metal-48xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 79,
+   "maximumNetworkInterfaces": 15
+  },
+  "r8gd.xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "r8gn.12xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 12
+  },
+  "r8gn.16xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 48,
+   "maximumNetworkInterfaces": 16
+  },
+  "r8gn.24xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 24
+  },
+  "r8gn.2xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "r8gn.48xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 24
+  },
+  "r8gn.4xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "r8gn.8xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 10
+  },
+  "r8gn.large": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 3
+  },
+  "r8gn.medium": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 2
+  },
+  "r8gn.metal-24xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 39,
+   "maximumNetworkInterfaces": 24
+  },
+  "r8gn.metal-48xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 78,
+   "maximumNetworkInterfaces": 24
+  },
+  "r8gn.xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "r8i-flex.12xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 12
+  },
+  "r8i-flex.16xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 48,
+   "maximumNetworkInterfaces": 16
+  },
+  "r8i-flex.2xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "r8i-flex.4xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "r8i-flex.8xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 10
+  },
+  "r8i-flex.large": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 3
+  },
+  "r8i-flex.xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "r8i.12xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 12
+  },
+  "r8i.16xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 48,
+   "maximumNetworkInterfaces": 16
+  },
+  "r8i.24xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 16
+  },
+  "r8i.2xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "r8i.32xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 88,
+   "maximumNetworkInterfaces": 24
+  },
+  "r8i.48xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 24
+  },
+  "r8i.4xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "r8i.8xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 10
+  },
+  "r8i.96xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 24
+  },
+  "r8i.large": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 3
+  },
+  "r8i.metal-48xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 24
+  },
+  "r8i.metal-96xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 79,
+   "maximumNetworkInterfaces": 24
+  },
+  "r8i.xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "r8ib.12xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 12
+  },
+  "r8ib.16xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 48,
+   "maximumNetworkInterfaces": 16
+  },
+  "r8ib.24xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 16
+  },
+  "r8ib.2xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "r8ib.32xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 88,
+   "maximumNetworkInterfaces": 16
+  },
+  "r8ib.48xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 24
+  },
+  "r8ib.4xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "r8ib.8xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "r8ib.96xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 24
+  },
+  "r8ib.large": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "r8ib.metal-48xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 24
+  },
+  "r8ib.metal-96xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 78,
+   "maximumNetworkInterfaces": 24
+  },
+  "r8ib.xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "r8id.12xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 12
+  },
+  "r8id.16xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 48,
+   "maximumNetworkInterfaces": 16
+  },
+  "r8id.24xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 16
+  },
+  "r8id.2xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "r8id.32xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 88,
+   "maximumNetworkInterfaces": 24
+  },
+  "r8id.48xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 24
+  },
+  "r8id.4xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "r8id.8xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 10
+  },
+  "r8id.96xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 24
+  },
+  "r8id.large": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 3
+  },
+  "r8id.metal-48xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 24
+  },
+  "r8id.metal-96xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 79,
+   "maximumNetworkInterfaces": 24
+  },
+  "r8id.xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "r8idb.12xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 12
+  },
+  "r8idb.16xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 48,
+   "maximumNetworkInterfaces": 16
+  },
+  "r8idb.24xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 16
+  },
+  "r8idb.2xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "r8idb.32xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 88,
+   "maximumNetworkInterfaces": 16
+  },
+  "r8idb.48xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 24
+  },
+  "r8idb.4xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "r8idb.8xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "r8idb.96xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 24
+  },
+  "r8idb.large": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "r8idb.metal-48xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 24
+  },
+  "r8idb.metal-96xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 78,
+   "maximumNetworkInterfaces": 24
+  },
+  "r8idb.xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "r8idn.12xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 12
+  },
+  "r8idn.16xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 48,
+   "maximumNetworkInterfaces": 16
+  },
+  "r8idn.24xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 16
+  },
+  "r8idn.2xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "r8idn.32xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 88,
+   "maximumNetworkInterfaces": 16
+  },
+  "r8idn.48xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 24
+  },
+  "r8idn.4xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "r8idn.8xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "r8idn.96xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 24
+  },
+  "r8idn.large": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "r8idn.metal-48xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 24
+  },
+  "r8idn.metal-96xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 78,
+   "maximumNetworkInterfaces": 24
+  },
+  "r8idn.xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "r8in.12xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 12
+  },
+  "r8in.16xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 48,
+   "maximumNetworkInterfaces": 16
+  },
+  "r8in.24xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 16
+  },
+  "r8in.2xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "r8in.32xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 88,
+   "maximumNetworkInterfaces": 16
+  },
+  "r8in.48xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 24
+  },
+  "r8in.4xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "r8in.8xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "r8in.96xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 24
+  },
+  "r8in.large": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "r8in.metal-48xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 24
+  },
+  "r8in.metal-96xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 78,
+   "maximumNetworkInterfaces": 24
+  },
+  "r8in.xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "r9g.12xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 12
+  },
+  "r9g.16xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 48,
+   "maximumNetworkInterfaces": 16
+  },
+  "r9g.24xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 24
+  },
+  "r9g.2xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "r9g.48xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 24
+  },
+  "r9g.4xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "r9g.8xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 10
+  },
+  "r9g.large": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 3
+  },
+  "r9g.medium": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 2
+  },
+  "r9g.metal-48xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 79,
+   "maximumNetworkInterfaces": 24
+  },
+  "r9g.xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "r9gd.12xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 12
+  },
+  "r9gd.16xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 48,
+   "maximumNetworkInterfaces": 16
+  },
+  "r9gd.24xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 24
+  },
+  "r9gd.2xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "r9gd.48xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 24
+  },
+  "r9gd.4xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "r9gd.8xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 10
+  },
+  "r9gd.large": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 3
+  },
+  "r9gd.medium": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 2
+  },
+  "r9gd.metal-48xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 79,
+   "maximumNetworkInterfaces": 24
+  },
+  "r9gd.xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "t1.micro": {
+   "maximumNetworkInterfaces": 2
+  },
+  "t2.2xlarge": {
+   "maximumNetworkInterfaces": 3
+  },
+  "t2.large": {
+   "maximumNetworkInterfaces": 3
+  },
+  "t2.medium": {
+   "maximumNetworkInterfaces": 3
+  },
+  "t2.micro": {
+   "maximumNetworkInterfaces": 2
+  },
+  "t2.nano": {
+   "maximumNetworkInterfaces": 2
+  },
+  "t2.small": {
+   "maximumNetworkInterfaces": 3
+  },
+  "t2.xlarge": {
+   "maximumNetworkInterfaces": 3
+  },
+  "t3.2xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "t3.large": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 3
+  },
+  "t3.medium": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 3
+  },
+  "t3.micro": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 2
+  },
+  "t3.nano": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 2
+  },
+  "t3.small": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 3
+  },
+  "t3.xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "t3a.2xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "t3a.large": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 3
+  },
+  "t3a.medium": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 3
+  },
+  "t3a.micro": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 2
+  },
+  "t3a.nano": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 2
+  },
+  "t3a.small": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 2
+  },
+  "t3a.xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "t4g.2xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "t4g.large": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 3
+  },
+  "t4g.medium": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 3
+  },
+  "t4g.micro": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 2
+  },
+  "t4g.nano": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 2
+  },
+  "t4g.small": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 3
+  },
+  "t4g.xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "t8i.medium": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 3
+  },
+  "t8i.micro": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 2
+  },
+  "t8i.nano": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 2
+  },
+  "t8i.small": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 3
+  },
+  "t9g.medium": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 3
+  },
+  "t9g.micro": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 2
+  },
+  "t9g.nano": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 2
+  },
+  "t9g.small": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 3
+  },
+  "trn1.2xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 4
+  },
+  "trn1.32xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 28,
+   "maximumNetworkInterfaces": 40
+  },
+  "trn1n.32xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 28,
+   "maximumNetworkInterfaces": 80
+  },
+  "trn2.3xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 2
+  },
+  "trn2.48xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 32
+  },
+  "trn2u.48xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 32
+  },
+  "trn3.48xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 32
+  },
+  "u-12tb1.112xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 15
+  },
+  "u-12tb1.metal": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 19,
+   "maximumNetworkInterfaces": 5
+  },
+  "u-18tb1.112xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 15
+  },
+  "u-18tb1.metal": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 19,
+   "maximumNetworkInterfaces": 15
+  },
+  "u-24tb1.112xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 15
+  },
+  "u-24tb1.metal": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 19,
+   "maximumNetworkInterfaces": 15
+  },
+  "u-3tb1.56xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "u-6tb1.112xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 15
+  },
+  "u-6tb1.56xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 15
+  },
+  "u-6tb1.metal": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 19,
+   "maximumNetworkInterfaces": 5
+  },
+  "u-9tb1.112xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 15
+  },
+  "u-9tb1.metal": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 19,
+   "maximumNetworkInterfaces": 5
+  },
+  "u7i-12tb.224xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 15
+  },
+  "u7i-6tb.112xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 15
+  },
+  "u7i-8tb.112xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 15
+  },
+  "u7in-16tb.224xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 16
+  },
+  "u7in-24tb.224xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 16
+  },
+  "u7in-32tb.224xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 16
+  },
+  "u7inh-32tb.480xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 16
+  },
+  "u8inh-48tb.516xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 126,
+   "maximumNetworkInterfaces": 24
+  },
+  "vt1.24xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 15
+  },
+  "vt1.3xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 4
+  },
+  "vt1.6xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 23,
+   "maximumNetworkInterfaces": 8
+  },
+  "x1.16xlarge": {
+   "attachmentLimitType": "xen",
+   "hypervisor": "xen",
+   "maximumEbsAttachments": 40,
+   "maximumNetworkInterfaces": 8
+  },
+  "x1.32xlarge": {
+   "attachmentLimitType": "xen",
+   "hypervisor": "xen",
+   "maximumEbsAttachments": 40,
+   "maximumNetworkInterfaces": 8
+  },
+  "x1e.16xlarge": {
+   "attachmentLimitType": "xen",
+   "hypervisor": "xen",
+   "maximumEbsAttachments": 40,
+   "maximumNetworkInterfaces": 8
+  },
+  "x1e.2xlarge": {
+   "attachmentLimitType": "xen",
+   "hypervisor": "xen",
+   "maximumEbsAttachments": 40,
+   "maximumNetworkInterfaces": 4
+  },
+  "x1e.32xlarge": {
+   "attachmentLimitType": "xen",
+   "hypervisor": "xen",
+   "maximumEbsAttachments": 40,
+   "maximumNetworkInterfaces": 8
+  },
+  "x1e.4xlarge": {
+   "attachmentLimitType": "xen",
+   "hypervisor": "xen",
+   "maximumEbsAttachments": 40,
+   "maximumNetworkInterfaces": 4
+  },
+  "x1e.8xlarge": {
+   "attachmentLimitType": "xen",
+   "hypervisor": "xen",
+   "maximumEbsAttachments": 40,
+   "maximumNetworkInterfaces": 4
+  },
+  "x1e.xlarge": {
+   "attachmentLimitType": "xen",
+   "hypervisor": "xen",
+   "maximumEbsAttachments": 40,
+   "maximumNetworkInterfaces": 3
+  },
+  "x2gd.12xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 8
+  },
+  "x2gd.16xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 15
+  },
+  "x2gd.2xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 4
+  },
+  "x2gd.4xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 8
+  },
+  "x2gd.8xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 8
+  },
+  "x2gd.large": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 3
+  },
+  "x2gd.medium": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 2
+  },
+  "x2gd.metal": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 31,
+   "maximumNetworkInterfaces": 15
+  },
+  "x2gd.xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 4
+  },
+  "x2idn.16xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 15
+  },
+  "x2idn.24xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 15
+  },
+  "x2idn.32xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 15
+  },
+  "x2idn.metal": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 31,
+   "maximumNetworkInterfaces": 15
+  },
+  "x2iedn.16xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 15
+  },
+  "x2iedn.24xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 15
+  },
+  "x2iedn.2xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 4
+  },
+  "x2iedn.32xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 15
+  },
+  "x2iedn.4xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 8
+  },
+  "x2iedn.8xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 8
+  },
+  "x2iedn.metal": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 31,
+   "maximumNetworkInterfaces": 15
+  },
+  "x2iedn.xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 4
+  },
+  "x2iezn.12xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 15
+  },
+  "x2iezn.2xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 4
+  },
+  "x2iezn.4xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "x2iezn.6xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "x2iezn.8xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 27,
+   "maximumNetworkInterfaces": 8
+  },
+  "x2iezn.metal": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 31,
+   "maximumNetworkInterfaces": 15
+  },
+  "x8aedz.12xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 16
+  },
+  "x8aedz.24xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 16
+  },
+  "x8aedz.3xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "x8aedz.6xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "x8aedz.large": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "x8aedz.metal-12xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 16
+  },
+  "x8aedz.metal-24xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 79,
+   "maximumNetworkInterfaces": 16
+  },
+  "x8aedz.xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "x8g.12xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "x8g.16xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 48,
+   "maximumNetworkInterfaces": 15
+  },
+  "x8g.24xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 15
+  },
+  "x8g.2xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "x8g.48xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 15
+  },
+  "x8g.4xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "x8g.8xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "x8g.large": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 3
+  },
+  "x8g.medium": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 2
+  },
+  "x8g.metal-24xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 39,
+   "maximumNetworkInterfaces": 15
+  },
+  "x8g.metal-48xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 79,
+   "maximumNetworkInterfaces": 15
+  },
+  "x8g.xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "x8i.12xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 12
+  },
+  "x8i.16xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 48,
+   "maximumNetworkInterfaces": 16
+  },
+  "x8i.24xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 16
+  },
+  "x8i.2xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "x8i.32xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 88,
+   "maximumNetworkInterfaces": 24
+  },
+  "x8i.48xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 24
+  },
+  "x8i.4xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "x8i.64xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 24
+  },
+  "x8i.8xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 10
+  },
+  "x8i.96xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 24
+  },
+  "x8i.large": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 3
+  },
+  "x8i.metal-48xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 24
+  },
+  "x8i.metal-96xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 79,
+   "maximumNetworkInterfaces": 24
+  },
+  "x8i.xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "x9g.12xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 12
+  },
+  "x9g.24xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 24
+  },
+  "x9g.2xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "x9g.48xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 24
+  },
+  "x9g.4xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "x9g.large": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 3
+  },
+  "x9g.medium": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 2
+  },
+  "x9g.metal-48xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 79,
+   "maximumNetworkInterfaces": 24
+  },
+  "x9g.xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "x9gd.12xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 12
+  },
+  "x9gd.24xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 64,
+   "maximumNetworkInterfaces": 24
+  },
+  "x9gd.2xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "x9gd.48xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 128,
+   "maximumNetworkInterfaces": 24
+  },
+  "x9gd.4xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 8
+  },
+  "x9gd.large": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 3
+  },
+  "x9gd.medium": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 2
+  },
+  "x9gd.metal-48xl": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 79,
+   "maximumNetworkInterfaces": 24
+  },
+  "x9gd.xlarge": {
+   "attachmentLimitType": "dedicated",
+   "maximumEbsAttachments": 32,
+   "maximumNetworkInterfaces": 4
+  },
+  "z1d.12xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 25,
+   "maximumNetworkInterfaces": 15
+  },
+  "z1d.2xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 4
+  },
+  "z1d.3xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 8
+  },
+  "z1d.6xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 8
+  },
+  "z1d.large": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 3
+  },
+  "z1d.metal": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 31,
+   "maximumNetworkInterfaces": 15
+  },
+  "z1d.xlarge": {
+   "attachmentLimitType": "shared",
+   "maximumEbsAttachments": 26,
+   "maximumNetworkInterfaces": 4
+  }
+ }
+}

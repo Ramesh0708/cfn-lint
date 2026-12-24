@@ -54,6 +54,35 @@
     },
     {
         "Filename": "test/fixtures/templates/integration/formats.yaml",
+        "Id": "e282b706-0e74-853d-8ed4-c9a5642e435e",
+        "Level": "Error",
+        "Location": {
+            "End": {
+                "ColumnNumber": 24,
+                "LineNumber": 30
+            },
+            "Path": [
+                "Resources",
+                "Instance1",
+                "Properties",
+                "NetworkInterfaces"
+            ],
+            "Start": {
+                "ColumnNumber": 7,
+                "LineNumber": 30
+            }
+        },
+        "Message": "3 network interfaces exceed the maximum of 2 for instance type 't2.micro'",
+        "ParentId": null,
+        "Rule": {
+            "Description": "Checks literal InstanceType values on AWS::EC2::Instance and AWS::EC2::LaunchTemplate against per-type network interface and EBS volume attachment limits. Nitro types with a shared limit count extra network interfaces against the EBS volume allowance.",
+            "Id": "E3734",
+            "ShortDescription": "EC2 instance attachments exceed the instance type limits",
+            "Source": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/volume_limits.html"
+        }
+    },
+    {
+        "Filename": "test/fixtures/templates/integration/formats.yaml",
         "Id": "0030de3f-c28c-0148-a503-13e3a6130c1e",
         "Level": "Error",
         "Location": {
