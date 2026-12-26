@@ -85,6 +85,41 @@ class TestForEachCollection(TestCase):
             ["A", "B"],
         )
 
+    def test_unresolved_list_item_reuses_placeholder(self):
+        cfn = Template(
+            "",
+            {"Parameters": {"TeamName": {"Type": "String"}}},
+            regions=["us-west-2"],
+        )
+        fec = _ForEachCollection(["Shared", {"Ref": "TeamName"}])
+        cache: dict[str, str] = {}
+        first = list(fec.values(cfn, cache, {}))
+        second = list(fec.values(cfn, cache, {}))
+        self.assertEqual(first[0], "Shared")
+        self.assertEqual(first, second)
+        self.assertNotEqual(first[1], "Shared")
+
+    def test_list_collection_resolves_outer_loop_params(self):
+        fec = _ForEachCollection([{"Ref": "Env"}, "Shared"])
+        self.assertListEqual(
+            list(fec.values(self.cfn, {}, {"Env": "Dev"})),
+            ["Dev", "Shared"],
+        )
+
+    def test_unresolved_list_item_cache_includes_outer_params(self):
+        cfn = Template(
+            "",
+            {"Parameters": {"TeamName": {"Type": "String"}}},
+            regions=["us-west-2"],
+        )
+        fec = _ForEachCollection([{"Ref": "TeamName"}])
+        cache: dict[str, str] = {}
+        first = list(fec.values(cfn, cache, {"Env": "Dev"}))
+        second = list(fec.values(cfn, cache, {"Env": "Prod"}))
+        again = list(fec.values(cfn, cache, {"Env": "Dev"}))
+        self.assertEqual(first, again)
+        self.assertNotEqual(first, second)
+
 
 class TestFnIf(TestCase):
     def setUp(self) -> None:
@@ -1808,3 +1843,187 @@ class TestFnJoinSplit(TestCase):
         ]:
             with self.assertRaises(_ResolveError):
                 _ForEachValue.create(obj).value(cfn)
+
+
+class TestTransformUnresolvedListRefReuse(TestCase):
+    """Regression tests for issue #5250.
+
+    An unresolved Ref inside an Fn::ForEach collection list must expand to the
+    same placeholder in every loop, including Outputs that refer to resources
+    created by another loop.
+    """
+
+    def setUp(self) -> None:
+        self.template_obj = convert_dict(
+            {
+                "AWSTemplateFormatVersion": "2010-09-09",
+                "Transform": "AWS::LanguageExtensions",
+                "Parameters": {
+                    "TeamName": {
+                        "Type": "String",
+                    },
+                },
+                "Resources": {
+                    "Fn::ForEach::Topics": [
+                        "Name",
+                        ["Shared", {"Ref": "TeamName"}],
+                        {
+                            "Topic${Name}": {
+                                "Type": "AWS::SNS::Topic",
+                            }
+                        },
+                    ],
+                    "Fn::ForEach::Subscriptions": [
+                        "Name",
+                        ["Shared", {"Ref": "TeamName"}],
+                        {
+                            "Subscription${Name}": {
+                                "Type": "AWS::SNS::Subscription",
+                                "Properties": {
+                                    "Protocol": "email",
+                                    "Endpoint": {"Fn::Sub": "${Name}@example.com"},
+                                    "TopicArn": {"Ref": {"Fn::Sub": "Topic${Name}"}},
+                                },
+                            }
+                        },
+                    ],
+                },
+                "Outputs": {
+                    "Fn::ForEach::TopicArns": [
+                        "Name",
+                        ["Shared", {"Ref": "TeamName"}],
+                        {
+                            "Topic${Name}Arn": {
+                                "Value": {
+                                    "Fn::GetAtt": [
+                                        {"Fn::Sub": "Topic${Name}"},
+                                        "TopicArn",
+                                    ]
+                                }
+                            }
+                        },
+                    ]
+                },
+            }
+        )
+        return super().setUp()
+
+    def test_transform(self):
+        cfn = Template(filename="", template=self.template_obj, regions=["us-east-1"])
+        matches, template = language_extension(cfn)
+        self.assertListEqual(matches, [])
+
+        resources = template["Resources"]
+        topics = sorted(k for k in resources if k.startswith("Topic"))
+        subscriptions = sorted(k for k in resources if k.startswith("Subscription"))
+        self.assertEqual(len(topics), 2)
+        self.assertEqual(len(subscriptions), 2)
+        self.assertIn("TopicShared", topics)
+        self.assertIn("SubscriptionShared", subscriptions)
+
+        team_topic = next(k for k in topics if k != "TopicShared")
+        suffix = team_topic.removeprefix("Topic")
+        team_subscription = f"Subscription{suffix}"
+        self.assertIn(team_subscription, subscriptions)
+        self.assertEqual(
+            resources[team_subscription]["Properties"]["TopicArn"],
+            {"Ref": team_topic},
+        )
+        self.assertEqual(
+            resources["SubscriptionShared"]["Properties"]["TopicArn"],
+            {"Ref": "TopicShared"},
+        )
+
+        outputs = template["Outputs"]
+        self.assertIn("TopicSharedArn", outputs)
+        self.assertIn(f"{team_topic}Arn", outputs)
+        self.assertEqual(
+            outputs[f"{team_topic}Arn"]["Value"],
+            {"Fn::GetAtt": [team_topic, "TopicArn"]},
+        )
+        self.assertEqual(
+            outputs["TopicSharedArn"]["Value"],
+            {"Fn::GetAtt": ["TopicShared", "TopicArn"]},
+        )
+
+
+class TestTransformNestedForEachOuterIdentifiers(TestCase):
+    """Nested Fn::ForEach collections must resolve outer loop identifiers."""
+
+    def test_inner_collection_refs_outer_identifier(self):
+        template_obj = convert_dict(
+            {
+                "Transform": ["AWS::LanguageExtensions"],
+                "Resources": {
+                    "Fn::ForEach::Outer": [
+                        "Env",
+                        ["Dev", "Prod"],
+                        {
+                            "Fn::ForEach::Inner": [
+                                "Name",
+                                [{"Ref": "Env"}, "Shared"],
+                                {
+                                    "Topic${Env}${Name}": {
+                                        "Type": "AWS::SNS::Topic",
+                                    }
+                                },
+                            ]
+                        },
+                    ]
+                },
+            }
+        )
+        cfn = Template(filename="", template=template_obj, regions=["us-east-1"])
+        matches, template = language_extension(cfn)
+        self.assertListEqual(matches, [])
+        self.assertEqual(
+            sorted(template["Resources"]),
+            [
+                "TopicDevDev",
+                "TopicDevShared",
+                "TopicProdProd",
+                "TopicProdShared",
+            ],
+        )
+
+    def test_nested_unresolved_join_does_not_duplicate_names(self):
+        template_obj = convert_dict(
+            {
+                "Transform": ["AWS::LanguageExtensions"],
+                "Parameters": {
+                    "TeamName": {
+                        "Type": "String",
+                    },
+                },
+                "Resources": {
+                    "Fn::ForEach::Outer": [
+                        "Env",
+                        ["Dev", "Prod"],
+                        {
+                            "Fn::ForEach::Inner": [
+                                "Name",
+                                [
+                                    {
+                                        "Fn::Join": [
+                                            "-",
+                                            [{"Ref": "Env"}, {"Ref": "TeamName"}],
+                                        ]
+                                    }
+                                ],
+                                {
+                                    "Topic${Name}": {
+                                        "Type": "AWS::SNS::Topic",
+                                    }
+                                },
+                            ]
+                        },
+                    ]
+                },
+            }
+        )
+        cfn = Template(filename="", template=template_obj, regions=["us-east-1"])
+        matches, template = language_extension(cfn)
+        self.assertListEqual(matches, [])
+        topics = list(template["Resources"])
+        self.assertEqual(len(topics), 2)
+        self.assertEqual(len(set(topics)), 2)

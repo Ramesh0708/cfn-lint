@@ -672,11 +672,18 @@ class _ForEachCollection:
         if self._collection:
             for item in self._collection:
                 try:
-                    yield item.value(cfn, {}, False)
+                    yield item.value(cfn, params, False)
                 except _ResolveError:
-                    v = "".join(random.choices(string.ascii_letters, k=_N))  # nosec
-                    collection_cache[item.hash] = v
-                    yield v
+                    # Key on the item and current loop params so outer
+                    # identifiers are included. Sibling loops then reuse one
+                    # placeholder, while nested expansions stay unique.
+                    cache_key = get_hash([item.hash, params])
+                    if cache_key in collection_cache:
+                        yield collection_cache[cache_key]
+                    else:
+                        v = "".join(random.choices(string.ascii_letters, k=_N))  # nosec
+                        collection_cache[cache_key] = v
+                        yield v
             return
         if self._fn:
             try:
